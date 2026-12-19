@@ -1,0 +1,8 @@
+{
+  "name": "Remix الميدان — لعبة كرة القدم",
+  "description": "لعبة كرة قدم تفاعلية مع نظام تسجيل الأهداف، لوحة نتيجة مباشرة، مؤقت للمباراة، واستوديو تصميم شعارات الفرق بطبقات SVG قابلة للتعديل.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
